@@ -1,2 +1,5 @@
-# funniest-one-line-status-update-v2
-One-line status update entry for the make.fun Funniest One-Line Status Update bounty.
+# Status: productive, if you ignore the last six hours.
+
+Status: productive, if you ignore the last six hours.
+
+Run `python3 main.py`. It writes `entry.txt` in `MAKEFUN_OUTPUT_DIR` (defaults to the current directory).
